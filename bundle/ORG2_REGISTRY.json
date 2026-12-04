@@ -1,0 +1,335 @@
+{
+ "schema": "cain42.org1.registry.v1",
+ "public_key": "b31eb3b5e0c822bfe550ff17b3946c22b598b84f95c0a6b8f079233c55374b3c",
+ "capabilities": [
+  {
+   "cap_id": "ORG1-C_SPELLED-G1",
+   "version": 1,
+   "name": "parse number words followed by a unit into digits",
+   "mechanisms": [
+    "spelled_pct"
+   ],
+   "generation": 0,
+   "parents": [
+    "ORG1-C_SPELLED-G1@ORG-1"
+   ],
+   "limitations": [
+    "surface normalisation only; the E161 solver is unchanged",
+    "constructed surface perturbations of real CLADDER stories",
+    "numeric notation only; no other linguistic surface is covered"
+   ],
+   "evidence": {
+    "gates_passed": true,
+    "imported_from": "ORG-1",
+    "seal": 930,
+    "merkle_root": "61e16cc234704e8ac5034dfcd78f4181a64061ef09686858cd8deaa34553f810"
+   },
+   "state": "VERIFIED",
+   "created_at": "2026-11-29T14:28:20Z",
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "entry_hash": "72e4056d47110e141e2f7bbdc9c2756a003c33339f8d40c5b90f75eb429efc58",
+   "signature": "791842b09c6f68c8af526cf5456b1f9e47e4ecc8674b2b9f6d3fe40795f03bd6cc514df0241a8dee58f00bdf4e27d7e82fb75433f0952a791c64564479e16002"
+  },
+  {
+   "cap_id": "ORG1-C_UNIT-G2",
+   "version": 1,
+   "name": "canonicalise per cent / pct / percentage-points spellings",
+   "mechanisms": [
+    "unit_canon"
+   ],
+   "generation": 0,
+   "parents": [
+    "ORG1-C_UNIT-G2@ORG-1"
+   ],
+   "limitations": [
+    "surface normalisation only; the E161 solver is unchanged",
+    "constructed surface perturbations of real CLADDER stories",
+    "numeric notation only; no other linguistic surface is covered"
+   ],
+   "evidence": {
+    "gates_passed": true,
+    "imported_from": "ORG-1",
+    "seal": 930,
+    "merkle_root": "61e16cc234704e8ac5034dfcd78f4181a64061ef09686858cd8deaa34553f810"
+   },
+   "state": "VERIFIED",
+   "created_at": "2026-11-29T14:28:20Z",
+   "prev_hash": "72e4056d47110e141e2f7bbdc9c2756a003c33339f8d40c5b90f75eb429efc58",
+   "entry_hash": "fe162cd1abff34fd4bec4b161e2bc742f008a76961f1e8dc3da574ef2f4a50c8",
+   "signature": "efa342a79c44725737d4c5d2ad27240fd49cfb59466697b331286f6c686fc23e914999b574b6986afd42117de25f472a5835f2e7748dc840d443ade8a97c4209"
+  },
+  {
+   "cap_id": "ORG1-RSI2-C_COLON-META",
+   "version": 1,
+   "name": "RSI2 discovery of C_COLON",
+   "mechanisms": [
+    "colon_ratio"
+   ],
+   "generation": 0,
+   "parents": [
+    "ORG1-RSI2-C_COLON-META@ORG-1"
+   ],
+   "limitations": [
+    "discovered by a policy comparison, not by the generation loop",
+    "surface normalisation only; E161 solver unchanged"
+   ],
+   "evidence": {
+    "gates_passed": true,
+    "imported_from": "ORG-1",
+    "seal": 930,
+    "merkle_root": "61e16cc234704e8ac5034dfcd78f4181a64061ef09686858cd8deaa34553f810"
+   },
+   "state": "VERIFIED",
+   "created_at": "2026-11-29T14:28:20Z",
+   "prev_hash": "fe162cd1abff34fd4bec4b161e2bc742f008a76961f1e8dc3da574ef2f4a50c8",
+   "entry_hash": "46bbcfa63138833f1c6672f77b49d458de5e34bcd9373b50e0a7920b6710abe5",
+   "signature": "f1ef9feb7822b52ffd1bea20728e1e16801206b7c162ca883e944ad8bcfca2fcc3a9c3ff4d4ee560ba021277831eff088f1fcc9d93105038048b411f343ea008"
+  },
+  {
+   "cap_id": "ORG1-RSI3-C_PEREVERY-META",
+   "version": 1,
+   "name": "RSI3 discovery of C_PEREVERY",
+   "mechanisms": [
+    "per_every_hundred"
+   ],
+   "generation": 0,
+   "parents": [
+    "ORG1-RSI3-C_PEREVERY-META@ORG-1"
+   ],
+   "limitations": [
+    "discovered by a policy comparison, not by the generation loop",
+    "surface normalisation only; E161 solver unchanged"
+   ],
+   "evidence": {
+    "gates_passed": true,
+    "imported_from": "ORG-1",
+    "seal": 930,
+    "merkle_root": "61e16cc234704e8ac5034dfcd78f4181a64061ef09686858cd8deaa34553f810"
+   },
+   "state": "VERIFIED",
+   "created_at": "2026-11-29T14:28:20Z",
+   "prev_hash": "46bbcfa63138833f1c6672f77b49d458de5e34bcd9373b50e0a7920b6710abe5",
+   "entry_hash": "5118126a2c58cf73edcf10c3565de83f64eb6cb88148e746add2ab60fc9c36fb",
+   "signature": "a0d85777478133956d5742c92fbcb16cf711b9ab39cc70826bfe8bc1017bb3319a979bb3f1216567f1edf9da10dae445298ab53989d310e36361f8653188e80b"
+  },
+  {
+   "cap_id": "ORG2-C_LEN-G1",
+   "version": 1,
+   "name": "len_imp conversion lexicon",
+   "mechanisms": [
+    "imperial_length"
+   ],
+   "generation": 1,
+   "parents": [
+    "ORG1-C_SPELLED-G1",
+    "ORG1-C_UNIT-G2",
+    "ORG1-RSI2-C_COLON-META",
+    "ORG1-RSI3-C_PEREVERY-META"
+   ],
+   "limitations": [
+    "selected lexicon; arithmetic is exact",
+    "one target dimension per task"
+   ],
+   "evidence": {
+    "gates_passed": true,
+    "gates": {
+     "dev_gain": {
+      "value": 1.0,
+      "passed": true
+     },
+     "verify_gain": {
+      "value": 1.0,
+      "passed": true
+     },
+     "mcnemar": {
+      "lost": 0,
+      "gained": 140,
+      "p_one_sided": 7.174648137343064e-43,
+      "passed": true
+     },
+     "no_regression": {
+      "value": 0.0,
+      "passed": true
+     }
+    },
+    "gap": "len_imp"
+   },
+   "state": "VERIFIED",
+   "created_at": "2026-11-29T14:28:22Z",
+   "prev_hash": "5118126a2c58cf73edcf10c3565de83f64eb6cb88148e746add2ab60fc9c36fb",
+   "entry_hash": "ddde866cdc1646ba3d7623d52fb0d61b605453650eccaa914f9da80624932847",
+   "signature": "7919278a6293224a08909914baa291a67a7d2665f3bc1b753c02016d84a94fed8759dd81631a7cbd335300b047b8571df30d8729c8bc617a27293f55b8981b0f"
+  },
+  {
+   "cap_id": "ORG2-C_MASS-G2",
+   "version": 1,
+   "name": "mass_imp conversion lexicon",
+   "mechanisms": [
+    "imperial_mass"
+   ],
+   "generation": 2,
+   "parents": [
+    "ORG1-C_SPELLED-G1",
+    "ORG1-C_UNIT-G2",
+    "ORG1-RSI2-C_COLON-META",
+    "ORG1-RSI3-C_PEREVERY-META",
+    "ORG2-C_LEN-G1"
+   ],
+   "limitations": [
+    "selected lexicon; arithmetic is exact",
+    "one target dimension per task"
+   ],
+   "evidence": {
+    "gates_passed": true,
+    "gates": {
+     "dev_gain": {
+      "value": 1.0,
+      "passed": true
+     },
+     "verify_gain": {
+      "value": 1.0,
+      "passed": true
+     },
+     "mcnemar": {
+      "lost": 0,
+      "gained": 140,
+      "p_one_sided": 7.174648137343064e-43,
+      "passed": true
+     },
+     "no_regression": {
+      "value": 0.0,
+      "passed": true
+     }
+    },
+    "gap": "mass_imp"
+   },
+   "state": "VERIFIED",
+   "created_at": "2026-11-29T14:28:22Z",
+   "prev_hash": "ddde866cdc1646ba3d7623d52fb0d61b605453650eccaa914f9da80624932847",
+   "entry_hash": "12c15716a74edec7d9cd0483b07625569665c820611c0748ce830b3b8742e194",
+   "signature": "cbff27d8b2dc27afaf9452fc627121d0b87d7f6c5bde04b6328c4be9cb705be3f740d93571d7cfbb8ba8abbeb4e36eb165ee255061463b0bd9ad71b43c74cb02"
+  },
+  {
+   "cap_id": "ORG2-C_TIME-G3",
+   "version": 1,
+   "name": "time_big conversion lexicon",
+   "mechanisms": [
+    "time_big"
+   ],
+   "generation": 3,
+   "parents": [
+    "ORG1-C_SPELLED-G1",
+    "ORG1-C_UNIT-G2",
+    "ORG1-RSI2-C_COLON-META",
+    "ORG1-RSI3-C_PEREVERY-META",
+    "ORG2-C_LEN-G1",
+    "ORG2-C_MASS-G2"
+   ],
+   "limitations": [
+    "selected lexicon; arithmetic is exact",
+    "one target dimension per task"
+   ],
+   "evidence": {
+    "gates_passed": true,
+    "gates": {
+     "dev_gain": {
+      "value": 1.0,
+      "passed": true
+     },
+     "verify_gain": {
+      "value": 1.0,
+      "passed": true
+     },
+     "mcnemar": {
+      "lost": 0,
+      "gained": 140,
+      "p_one_sided": 7.174648137343064e-43,
+      "passed": true
+     },
+     "no_regression": {
+      "value": 0.0,
+      "passed": true
+     }
+    },
+    "gap": "time_big"
+   },
+   "state": "VERIFIED",
+   "created_at": "2026-11-29T14:28:23Z",
+   "prev_hash": "12c15716a74edec7d9cd0483b07625569665c820611c0748ce830b3b8742e194",
+   "entry_hash": "e36d836e5118161bd18bba38242d52a1194acaaec0085055e29a94f67ac8e1ad",
+   "signature": "74d637b2a9eaef17eb220ccd52f17ba9c37e759e275443da3c328212616b0a7e75a00d11b24448510392b6f0aa70f909b07b5cc866f1e7736df06f4d83e73108"
+  }
+ ],
+ "revocations": [],
+ "lineage": [
+  {
+   "seq": 1,
+   "cap_id": "ORG1-C_SPELLED-G1",
+   "generation": 0,
+   "operation": "inherit",
+   "parents": "[\"ORG1-C_SPELLED-G1@ORG-1\"]",
+   "at": "2026-11-29T14:28:20Z",
+   "entry_hash": "72e4056d47110e141e2f7bbdc9c2756a003c33339f8d40c5b90f75eb429efc58"
+  },
+  {
+   "seq": 2,
+   "cap_id": "ORG1-C_UNIT-G2",
+   "generation": 0,
+   "operation": "inherit",
+   "parents": "[\"ORG1-C_UNIT-G2@ORG-1\"]",
+   "at": "2026-11-29T14:28:20Z",
+   "entry_hash": "fe162cd1abff34fd4bec4b161e2bc742f008a76961f1e8dc3da574ef2f4a50c8"
+  },
+  {
+   "seq": 3,
+   "cap_id": "ORG1-RSI2-C_COLON-META",
+   "generation": 0,
+   "operation": "inherit",
+   "parents": "[\"ORG1-RSI2-C_COLON-META@ORG-1\"]",
+   "at": "2026-11-29T14:28:20Z",
+   "entry_hash": "46bbcfa63138833f1c6672f77b49d458de5e34bcd9373b50e0a7920b6710abe5"
+  },
+  {
+   "seq": 4,
+   "cap_id": "ORG1-RSI3-C_PEREVERY-META",
+   "generation": 0,
+   "operation": "inherit",
+   "parents": "[\"ORG1-RSI3-C_PEREVERY-META@ORG-1\"]",
+   "at": "2026-11-29T14:28:20Z",
+   "entry_hash": "5118126a2c58cf73edcf10c3565de83f64eb6cb88148e746add2ab60fc9c36fb"
+  },
+  {
+   "seq": 5,
+   "cap_id": "ORG2-C_LEN-G1",
+   "generation": 1,
+   "operation": "inherit",
+   "parents": "[\"ORG1-C_SPELLED-G1\", \"ORG1-C_UNIT-G2\", \"ORG1-RSI2-C_COLON-META\", \"ORG1-RSI3-C_PEREVERY-META\"]",
+   "at": "2026-11-29T14:28:22Z",
+   "entry_hash": "ddde866cdc1646ba3d7623d52fb0d61b605453650eccaa914f9da80624932847"
+  },
+  {
+   "seq": 6,
+   "cap_id": "ORG2-C_MASS-G2",
+   "generation": 2,
+   "operation": "inherit",
+   "parents": "[\"ORG1-C_SPELLED-G1\", \"ORG1-C_UNIT-G2\", \"ORG1-RSI2-C_COLON-META\", \"ORG1-RSI3-C_PEREVERY-META\", \"ORG2-C_LEN-G1\"]",
+   "at": "2026-11-29T14:28:22Z",
+   "entry_hash": "12c15716a74edec7d9cd0483b07625569665c820611c0748ce830b3b8742e194"
+  },
+  {
+   "seq": 7,
+   "cap_id": "ORG2-C_TIME-G3",
+   "generation": 3,
+   "operation": "inherit",
+   "parents": "[\"ORG1-C_SPELLED-G1\", \"ORG1-C_UNIT-G2\", \"ORG1-RSI2-C_COLON-META\", \"ORG1-RSI3-C_PEREVERY-META\", \"ORG2-C_LEN-G1\", \"ORG2-C_MASS-G2\"]",
+   "at": "2026-11-29T14:28:23Z",
+   "entry_hash": "e36d836e5118161bd18bba38242d52a1194acaaec0085055e29a94f67ac8e1ad"
+  }
+ ],
+ "chain": {
+  "entries": 7,
+  "valid": true,
+  "bad": [],
+  "head": "e36d836e5118161bd18bba38242d52a1194acaaec0085055e29a94f67ac8e1ad"
+ }
+}

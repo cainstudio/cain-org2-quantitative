@@ -1,0 +1,50 @@
+{
+ "checks": [
+  {
+   "url": "https://cainstudio.online/org2.html",
+   "status": 200,
+   "block": null
+  },
+  {
+   "url": "https://cainstudio.online/org2-snapshot.json",
+   "status": 200,
+   "block": null
+  },
+  {
+   "url": "https://cainstudio.online/",
+   "status": 200,
+   "block": true
+  },
+  {
+   "url": "https://mcpgate.online/org2.html",
+   "status": 200,
+   "block": null
+  },
+  {
+   "url": "https://mcpgate.online/org2-snapshot.json",
+   "status": 200,
+   "block": null
+  },
+  {
+   "url": "https://mcpgate.online/",
+   "status": 200,
+   "block": true
+  },
+  {
+   "url": "https://clawx.click/org2.html",
+   "status": 200,
+   "block": null
+  },
+  {
+   "url": "https://clawx.click/org2-snapshot.json",
+   "status": 200,
+   "block": null
+  },
+  {
+   "url": "https://clawx.click/",
+   "status": 200,
+   "block": true
+  }
+ ],
+ "all_ok": true
+}

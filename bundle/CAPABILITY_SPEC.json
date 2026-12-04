@@ -1,0 +1,149 @@
+{
+ "schema": "cain42.org2.capability_spec.v1",
+ "note": "unit lexicons; engine source withheld; the verifier re-creates the conversion",
+ "base_units": {
+  "m": [
+   "length",
+   1.0
+  ],
+  "km": [
+   "length",
+   1000.0
+  ],
+  "cm": [
+   "length",
+   0.01
+  ],
+  "mm": [
+   "length",
+   0.001
+  ],
+  "kg": [
+   "mass",
+   1.0
+  ],
+  "g": [
+   "mass",
+   0.001
+  ],
+  "mg": [
+   "mass",
+   1e-06
+  ],
+  "s": [
+   "time",
+   1.0
+  ],
+  "ms": [
+   "time",
+   0.001
+  ]
+ },
+ "learned_units": {
+  "imperial_length": {
+   "mile": [
+    "length",
+    1609.344
+   ],
+   "miles": [
+    "length",
+    1609.344
+   ],
+   "yard": [
+    "length",
+    0.9144
+   ],
+   "yards": [
+    "length",
+    0.9144
+   ],
+   "foot": [
+    "length",
+    0.3048
+   ],
+   "feet": [
+    "length",
+    0.3048
+   ],
+   "inch": [
+    "length",
+    0.0254
+   ],
+   "inches": [
+    "length",
+    0.0254
+   ]
+  },
+  "imperial_mass": {
+   "pound": [
+    "mass",
+    0.45359237
+   ],
+   "pounds": [
+    "mass",
+    0.45359237
+   ],
+   "ounce": [
+    "mass",
+    0.028349523125
+   ],
+   "ounces": [
+    "mass",
+    0.028349523125
+   ],
+   "stone": [
+    "mass",
+    6.35029318
+   ],
+   "stones": [
+    "mass",
+    6.35029318
+   ]
+  },
+  "time_big": {
+   "minute": [
+    "time",
+    60.0
+   ],
+   "minutes": [
+    "time",
+    60.0
+   ],
+   "hour": [
+    "time",
+    3600.0
+   ],
+   "hours": [
+    "time",
+    3600.0
+   ],
+   "day": [
+    "time",
+    86400.0
+   ],
+   "days": [
+    "time",
+    86400.0
+   ]
+  }
+ },
+ "candidates": {
+  "C_NONE": [],
+  "C_LEN": [
+   "imperial_length"
+  ],
+  "C_MASS": [
+   "imperial_mass"
+  ],
+  "C_TIME": [
+   "time_big"
+  ],
+  "C_COMPOUND": [
+   "imperial_length",
+   "compound_ft_in"
+  ],
+  "C_STRIP": [
+   "strip_unit"
+  ]
+ }
+}

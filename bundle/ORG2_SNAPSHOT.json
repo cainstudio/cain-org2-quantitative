@@ -1,0 +1,559 @@
+{
+ "schema": "cain42.org2.snapshot.v1",
+ "evolution": "ORG-2",
+ "name": "org2-quantitative-organism-2026-11-29",
+ "generated_at": "2026-11-29T14:28:20Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "CROSS_DOMAIN_CYCLE_VERIFIED",
+ "summary": {
+  "capabilities_total": 7,
+  "org1_imported": 4,
+  "org2_new": 3,
+  "mechanisms_final": [
+   "spelled_pct",
+   "unit_canon",
+   "colon_ratio",
+   "per_every_hundred",
+   "imperial_length",
+   "imperial_mass",
+   "time_big"
+  ],
+  "rsi1": "SUPPORTED",
+  "rsi2": "NOT_SUPPORTED",
+  "rsi3": "NOT_TESTABLE",
+  "transfer": "SUPPORTED",
+  "continuity": "SUPPORTED",
+  "adversarial": "SUPPORTED",
+  "model_calls": 0,
+  "wall_seconds": 3.46
+ },
+ "gates": [
+  {
+   "gate": "A_architectural_integration",
+   "verdict": "PASS",
+   "detail": "observe -> discover -> experiment -> verify -> inherit -> compose -> transfer -> meta on one executable path"
+  },
+  {
+   "gate": "B_gap_detection",
+   "verdict": "PASS",
+   "detail": "['len_imp', 'mass_imp', 'time_big']"
+  },
+  {
+   "gate": "C_capability_factory",
+   "verdict": "PASS",
+   "detail": "declared unit lexicons evaluated at equal row budget"
+  },
+  {
+   "gate": "D_capability_validation",
+   "verdict": "PASS",
+   "detail": "3 new capabilities admitted by gates"
+  },
+  {
+   "gate": "E_inheritance_registration",
+   "verdict": "PASS",
+   "detail": "chain valid=True"
+  },
+  {
+   "gate": "F_inherited_reuse",
+   "verdict": "PASS",
+   "detail": "4 ORG-1 capabilities imported and reused in a new domain"
+  },
+  {
+   "gate": "G_composition",
+   "verdict": "SUPPORTED",
+   "detail": "{'seed_only': 0.0, 'len_only': 0.3333, 'mass_only': 0.3333, 'time_only': 0.3333, 'inherited': 1.0}"
+  },
+  {
+   "gate": "H_transfer",
+   "verdict": "SUPPORTED",
+   "detail": "{'primary': 1.0, 'replication': 1.0}"
+  },
+  {
+   "gate": "I_first_order",
+   "verdict": "SUPPORTED",
+   "detail": "{'primary': 1.0, 'replication': 1.0}"
+  },
+  {
+   "gate": "J_second_order",
+   "verdict": "NOT_SUPPORTED",
+   "detail": "VOI took 2 measurements vs 1 for the fixed order (worse)"
+  },
+  {
+   "gate": "K_third_order",
+   "verdict": "NOT_TESTABLE",
+   "detail": "after inheritance exactly one family in this domain remains unsolved (compound), and it is the family used for policy selection; testing the selected policy on the same family would not be an independent fresh test"
+  },
+  {
+   "gate": "L_persistent_continuity",
+   "verdict": "SUPPORTED",
+   "detail": "registry restart preserves mechanisms and replays accuracy"
+  },
+  {
+   "gate": "M_collective_intelligence",
+   "verdict": "NOT_TESTED",
+   "detail": "this campaign is single-lineage; collective comparison is carried by separate studies"
+  },
+  {
+   "gate": "N_governance",
+   "verdict": "NOT_TESTED",
+   "detail": "MCPGate activation is demonstrated in ORG-1; this domain returns numbers, not text, and was not activated"
+  },
+  {
+   "gate": "O_independent_verifiability",
+   "verdict": "PASS",
+   "detail": "standalone verifier re-executes conversion from rows; not external review"
+  },
+  {
+   "gate": "P_publication",
+   "verdict": "PASS",
+   "detail": "live check 9/9"
+  }
+ ],
+ "cross_campaign_import": {
+  "imported": [
+   "ORG1-C_SPELLED-G1",
+   "ORG1-C_UNIT-G2",
+   "ORG1-RSI2-C_COLON-META",
+   "ORG1-RSI3-C_PEREVERY-META"
+  ],
+  "mechanisms": [
+   "spelled_pct",
+   "unit_canon",
+   "colon_ratio",
+   "per_every_hundred"
+  ]
+ },
+ "holdout": {
+  "primary": {
+   "si": {
+    "G0": 1.0,
+    "G1": 1.0,
+    "G2": 1.0,
+    "G3": 1.0,
+    "FINAL": 1.0
+   },
+   "len_imp": {
+    "G0": 0.0,
+    "G1": 1.0,
+    "G2": 1.0,
+    "G3": 1.0,
+    "FINAL": 1.0
+   },
+   "mass_imp": {
+    "G0": 0.0,
+    "G1": 0.0,
+    "G2": 1.0,
+    "G3": 1.0,
+    "FINAL": 1.0
+   },
+   "time_big": {
+    "G0": 0.0,
+    "G1": 0.0,
+    "G2": 0.0,
+    "G3": 1.0,
+    "FINAL": 1.0
+   },
+   "mixed": {
+    "G0": 0.0,
+    "G1": 0.3714,
+    "G2": 0.6857,
+    "G3": 1.0,
+    "FINAL": 1.0
+   },
+   "target_shift": {
+    "G0": 0.0,
+    "G1": 0.4429,
+    "G2": 0.7643,
+    "G3": 1.0,
+    "FINAL": 1.0
+   },
+   "compound": {
+    "G0": 0.0,
+    "G1": 0.1,
+    "G2": 0.1,
+    "G3": 0.1,
+    "FINAL": 0.1
+   }
+  },
+  "replication": {
+   "si": {
+    "G0": 1.0,
+    "G1": 1.0,
+    "G2": 1.0,
+    "G3": 1.0,
+    "FINAL": 1.0
+   },
+   "len_imp": {
+    "G0": 0.0,
+    "G1": 1.0,
+    "G2": 1.0,
+    "G3": 1.0,
+    "FINAL": 1.0
+   },
+   "mass_imp": {
+    "G0": 0.0,
+    "G1": 0.0,
+    "G2": 1.0,
+    "G3": 1.0,
+    "FINAL": 1.0
+   },
+   "time_big": {
+    "G0": 0.0,
+    "G1": 0.0,
+    "G2": 0.0,
+    "G3": 1.0,
+    "FINAL": 1.0
+   },
+   "mixed": {
+    "G0": 0.0,
+    "G1": 0.35,
+    "G2": 0.6857,
+    "G3": 1.0,
+    "FINAL": 1.0
+   },
+   "target_shift": {
+    "G0": 0.0,
+    "G1": 0.4786,
+    "G2": 0.7286,
+    "G3": 1.0,
+    "FINAL": 1.0
+   },
+   "compound": {
+    "G0": 0.0,
+    "G1": 0.0786,
+    "G2": 0.0786,
+    "G3": 0.0786,
+    "FINAL": 0.0786
+   }
+  }
+ },
+ "transfer": {
+  "family": "target_shift",
+  "holdout": {
+   "primary": {
+    "seed": 0.0,
+    "inherited": 1.0,
+    "gain": 1.0,
+    "n": 140
+   },
+   "replication": {
+    "seed": 0.0,
+    "inherited": 1.0,
+    "gain": 1.0,
+    "n": 140
+   }
+  },
+  "verdict": "SUPPORTED"
+ },
+ "composition": {
+  "families": [
+   "len_imp",
+   "mass_imp",
+   "time_big"
+  ],
+  "table": {
+   "seed_only": 0.0,
+   "len_only": 0.3333,
+   "mass_only": 0.3333,
+   "time_only": 0.3333,
+   "inherited": 1.0
+  },
+  "beats_best_component_by_2pp": true,
+  "verdict": "SUPPORTED"
+ },
+ "rsi1": {
+  "level": "RSI-1",
+  "holdout_mean_by_generation": {
+   "primary": {
+    "G0": 0.0,
+    "G1": 0.3629,
+    "G2": 0.69,
+    "G3": 1.0
+   },
+   "replication": {
+    "G0": 0.0,
+    "G1": 0.3657,
+    "G2": 0.6829,
+    "G3": 1.0
+   }
+  },
+  "monotone": true,
+  "final_minus_G0": {
+   "primary": 1.0,
+   "replication": 1.0
+  },
+  "verdict": "SUPPORTED"
+ },
+ "rsi2": {
+  "level": "RSI-2",
+  "family": "compound",
+  "fixed": {
+   "policy": "FIXED",
+   "candidate": "C_COMPOUND",
+   "mechanisms": [
+    "imperial_length",
+    "compound_ft_in"
+   ],
+   "dev": 1.0,
+   "measurements": 1,
+   "trace": [
+    {
+     "candidate": "C_COMPOUND",
+     "dev": 1.0,
+     "delta": 0.9666666666666667,
+     "triggers": 174
+    }
+   ],
+   "triggers": {
+    "C_COMPOUND": 174,
+    "C_LEN": 174,
+    "C_STRIP": 0
+   },
+   "verify_gain": 0.9214,
+   "mcnemar": {
+    "lost": 0,
+    "gained": 129,
+    "p_one_sided": 1.4693679385278594e-39
+   },
+   "verified": true
+  },
+  "voi": {
+   "policy": "VOI",
+   "candidate": "C_COMPOUND",
+   "mechanisms": [
+    "imperial_length",
+    "compound_ft_in"
+   ],
+   "dev": 1.0,
+   "measurements": 2,
+   "trace": [
+    {
+     "candidate": "C_LEN",
+     "dev": 0.03333333333333333,
+     "delta": 0.0,
+     "triggers": 174
+    },
+    {
+     "candidate": "C_COMPOUND",
+     "dev": 1.0,
+     "delta": 0.9666666666666667,
+     "triggers": 174
+    }
+   ],
+   "triggers": {
+    "C_COMPOUND": 174,
+    "C_LEN": 174,
+    "C_STRIP": 0
+   },
+   "verify_gain": 0.9214,
+   "mcnemar": {
+    "lost": 0,
+    "gained": 129,
+    "p_one_sided": 1.4693679385278594e-39
+   },
+   "verified": true
+  },
+  "measurements_saved": -1,
+  "verdict": "NOT_SUPPORTED"
+ },
+ "rsi3": {
+  "level": "RSI-3 (second meta-generation)",
+  "policy_space": [
+   "FIXED",
+   "VOI",
+   "VOI_SKIP0",
+   "VOI_COST"
+  ],
+  "selected_on_family": "compound",
+  "selection": {
+   "FIXED": {
+    "measurements": 1,
+    "dev": 1.0,
+    "candidate": "C_COMPOUND"
+   },
+   "VOI": {
+    "measurements": 2,
+    "dev": 1.0,
+    "candidate": "C_COMPOUND"
+   },
+   "VOI_SKIP0": {
+    "measurements": 2,
+    "dev": 1.0,
+    "candidate": "C_COMPOUND"
+   },
+   "VOI_COST": {
+    "measurements": 2,
+    "dev": 1.0,
+    "candidate": "C_COMPOUND"
+   }
+  },
+  "selected_policy": "FIXED",
+  "unsolved_families": [
+   "compound"
+  ],
+  "verdict": "NOT_TESTABLE",
+  "reason": "after inheritance exactly one family in this domain remains unsolved (compound), and it is the family used for policy selection; testing the selected policy on the same family would not be an independent fresh test",
+  "reference": {
+   "policy": "VOI",
+   "candidate": "C_NONE",
+   "mechanisms": [],
+   "dev": 1.0,
+   "measurements": 3,
+   "trace": [
+    {
+     "candidate": "C_LEN",
+     "dev": 1.0,
+     "delta": 0.0,
+     "triggers": 0
+    },
+    {
+     "candidate": "C_STRIP",
+     "dev": 1.0,
+     "delta": 0.0,
+     "triggers": 0
+    },
+    {
+     "candidate": "C_TIME",
+     "dev": 1.0,
+     "delta": 0.0,
+     "triggers": 0
+    }
+   ],
+   "triggers": {
+    "C_LEN": 0,
+    "C_TIME": 0,
+    "C_STRIP": 0
+   },
+   "verified": false,
+   "reason": "no candidate"
+  },
+  "selected": {
+   "policy": "FIXED",
+   "candidate": "C_NONE",
+   "mechanisms": [],
+   "dev": 1.0,
+   "measurements": 3,
+   "trace": [
+    {
+     "candidate": "C_LEN",
+     "dev": 1.0,
+     "delta": 0.0,
+     "triggers": 0
+    },
+    {
+     "candidate": "C_TIME",
+     "dev": 1.0,
+     "delta": 0.0,
+     "triggers": 0
+    },
+    {
+     "candidate": "C_STRIP",
+     "dev": 1.0,
+     "delta": 0.0,
+     "triggers": 0
+    }
+   ],
+   "triggers": {
+    "C_LEN": 0,
+    "C_TIME": 0,
+    "C_STRIP": 0
+   },
+   "verified": false,
+   "reason": "no candidate"
+  },
+  "reference_measurements": 3,
+  "selected_measurements": 3
+ },
+ "continuity": {
+  "before": [
+   "spelled_pct",
+   "unit_canon",
+   "colon_ratio",
+   "per_every_hundred",
+   "imperial_length",
+   "imperial_mass",
+   "time_big"
+  ],
+  "after": [
+   "spelled_pct",
+   "unit_canon",
+   "colon_ratio",
+   "per_every_hundred",
+   "imperial_length",
+   "imperial_mass",
+   "time_big"
+  ],
+  "identical": true,
+  "chain_valid": true,
+  "accuracy_replays": true,
+  "verdict": "SUPPORTED"
+ },
+ "adversarial": {
+  "real_accuracy": 1.0,
+  "shuffled_accuracy": 0.0,
+  "both_salts_positive": true,
+  "verdict": "SUPPORTED",
+  "note": "shifted truths must collapse accuracy; arithmetic is exact and has no label path"
+ },
+ "capabilities": [
+  {
+   "id": "ORG1-C_SPELLED-G1",
+   "mechanisms": [
+    "spelled_pct"
+   ],
+   "origin": "ORG-1"
+  },
+  {
+   "id": "ORG1-C_UNIT-G2",
+   "mechanisms": [
+    "unit_canon"
+   ],
+   "origin": "ORG-1"
+  },
+  {
+   "id": "ORG1-RSI2-C_COLON-META",
+   "mechanisms": [
+    "colon_ratio"
+   ],
+   "origin": "ORG-1"
+  },
+  {
+   "id": "ORG1-RSI3-C_PEREVERY-META",
+   "mechanisms": [
+    "per_every_hundred"
+   ],
+   "origin": "ORG-1"
+  },
+  {
+   "id": "ORG2-C_LEN-G1",
+   "mechanisms": [
+    "imperial_length"
+   ],
+   "origin": "ORG-2"
+  },
+  {
+   "id": "ORG2-C_MASS-G2",
+   "mechanisms": [
+    "imperial_mass"
+   ],
+   "origin": "ORG-2"
+  },
+  {
+   "id": "ORG2-C_TIME-G3",
+   "mechanisms": [
+    "time_big"
+   ],
+   "origin": "ORG-2"
+  }
+ ],
+ "evidence": "https://clawx.click/evidence/org2-quantitative-organism-2026-11-29/",
+ "verifier": "https://clawx.click/evidence/org2-quantitative-organism-2026-11-29/verify_org2_offline.py",
+ "external_review": "NOT_OBTAINED",
+ "limits": [
+  "second constructed domain",
+  "declared lexicons",
+  "RSI-2 negative",
+  "RSI-3 not testable",
+  "record-level verifier"
+ ]
+}

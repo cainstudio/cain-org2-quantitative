@@ -1,0 +1,22 @@
+{
+ "cases": [
+  {
+   "mutation": "merkle_root",
+   "rejected": true
+  },
+  {
+   "mutation": "file_hash",
+   "rejected": true
+  },
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "registry",
+   "rejected": true
+  }
+ ],
+ "rejected": 4,
+ "total": 4
+}

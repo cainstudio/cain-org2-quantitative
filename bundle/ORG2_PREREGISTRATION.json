@@ -1,0 +1,40 @@
+{
+ "schema": "cain42.org2.preregistration.v1",
+ "evolution": "ORG-2",
+ "domain": "quantitative unit conversion",
+ "frozen_at": "2026-11-29T14:28:20Z",
+ "question": "Does the inheritance cycle replicate in a different cognitive domain, and does a second meta-generation of policy selection improve the discovery process?",
+ "inherits_from": {
+  "evolution": "ORG-1",
+  "seal": 930
+ },
+ "thresholds": {
+  "min_gain": 0.05,
+  "alpha": 0.05,
+  "dev_rows": 180,
+  "verify_rows": 140,
+  "holdout_rows": 140
+ },
+ "salt_commitments": {
+  "verify": "9991d67e7b38051e795cd421ff16e61f35e68bf14c9cc804a15c7abfdcd918d8",
+  "primary": "b387aa8f2a5455dacabaad13a43ad6e1130e830ef823c9ca7b0ca7d935b0b55b",
+  "replication": "057b5946682a1eda40eb1e851c065512cf69efde8656ae0fa08feaf75950739c"
+ },
+ "generations": [
+  "G1 len_imp",
+  "G2 mass_imp",
+  "G3 time_big"
+ ],
+ "hypotheses": {
+  "H1_cross_domain_inheritance": ">=2 unit lexicons admitted by gates and inherited",
+  "H2_composition": "the inherited lexicon beats every single family on the joint set by >=2pp",
+  "H3_transfer": "inherited lexicons beat the base on unseen target units by >=10pp on both salts",
+  "H4_RSI1": "held-out mean is non-decreasing and final-G0 >= 5pp",
+  "H5_RSI2": "VOI finds a verified lexicon in fewer measurements than the fixed order",
+  "H6_RSI3": "a policy selected on one family beats the reference on a different fresh family in measurements, with equal or better quality",
+  "H7_continuity": "a registry restart preserves mechanisms and replays accuracy",
+  "H8_cross_campaign": "the new registry starts with ORG-1's verified mechanisms"
+ },
+ "decision_rule": "A capability is inherited only if every gate passes. A tie is not an improvement.",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+}
